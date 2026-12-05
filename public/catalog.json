@@ -1,0 +1,1758 @@
+[
+  {
+    "id": "orchid/right-reflection",
+    "family": "Orchid",
+    "name": "01 - Right Reflection",
+    "stops": [
+      {
+        "color": "#63204B",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#240A1C",
+        "offset": 0.2,
+        "opacity": 1
+      },
+      {
+        "color": "#9A2F7A",
+        "offset": 0.55,
+        "opacity": 1
+      },
+      {
+        "color": "#E665BD",
+        "offset": 0.72,
+        "opacity": 1
+      },
+      {
+        "color": "#63204B",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "orchid/descending-reflection",
+    "family": "Orchid",
+    "name": "02 - Descending Reflection",
+    "stops": [
+      {
+        "color": "#E665BD",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#BD4899",
+        "offset": 0.25,
+        "opacity": 1
+      },
+      {
+        "color": "#9A2F7A",
+        "offset": 0.45,
+        "opacity": 1
+      },
+      {
+        "color": "#240A1C",
+        "offset": 0.8,
+        "opacity": 1
+      },
+      {
+        "color": "#63204B",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "orchid/dual-reflection",
+    "family": "Orchid",
+    "name": "03 - Dual Reflection",
+    "stops": [
+      {
+        "color": "#BD4899",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#E665BD",
+        "offset": 0.25,
+        "opacity": 1
+      },
+      {
+        "color": "#9A2F7A",
+        "offset": 0.4,
+        "opacity": 1
+      },
+      {
+        "color": "#240A1C",
+        "offset": 0.7,
+        "opacity": 1
+      },
+      {
+        "color": "#9A2F7A",
+        "offset": 0.94,
+        "opacity": 1
+      },
+      {
+        "color": "#63204B",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "orchid/double-band",
+    "family": "Orchid",
+    "name": "04 - Double Band",
+    "stops": [
+      {
+        "color": "#BD4899",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#240A1C",
+        "offset": 0.32,
+        "opacity": 1
+      },
+      {
+        "color": "#240A1C",
+        "offset": 0.4,
+        "opacity": 1
+      },
+      {
+        "color": "#E665BD",
+        "offset": 0.7,
+        "opacity": 1
+      },
+      {
+        "color": "#240A1C",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "orchid/broad-highlight",
+    "family": "Orchid",
+    "name": "05 - Broad Highlight",
+    "stops": [
+      {
+        "color": "#240A1C",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#63204B",
+        "offset": 0.2,
+        "opacity": 1
+      },
+      {
+        "color": "#EB70C3",
+        "offset": 0.5,
+        "opacity": 1
+      },
+      {
+        "color": "#E665BD",
+        "offset": 0.65,
+        "opacity": 1
+      },
+      {
+        "color": "#240A1C",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "orchid/dark-multi-band",
+    "family": "Orchid",
+    "name": "06 - Dark Multi-Band",
+    "stops": [
+      {
+        "color": "#240A1C",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#63204B",
+        "offset": 0.3,
+        "opacity": 1
+      },
+      {
+        "color": "#240A1C",
+        "offset": 0.5,
+        "opacity": 1
+      },
+      {
+        "color": "#9A2F7A",
+        "offset": 0.78,
+        "opacity": 1
+      },
+      {
+        "color": "#240A1C",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "orchid/centered-reflection",
+    "family": "Orchid",
+    "name": "07 - Centered Reflection",
+    "stops": [
+      {
+        "color": "#63204B",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#9A2F7A",
+        "offset": 0.25,
+        "opacity": 1
+      },
+      {
+        "color": "#EB70C3",
+        "offset": 0.5,
+        "opacity": 1
+      },
+      {
+        "color": "#E665BD",
+        "offset": 0.6,
+        "opacity": 1
+      },
+      {
+        "color": "#9A2F7A",
+        "offset": 0.8,
+        "opacity": 1
+      },
+      {
+        "color": "#63204B",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "orchid/dark-core",
+    "family": "Orchid",
+    "name": "08 - Dark Core",
+    "stops": [
+      {
+        "color": "#9A2F7A",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#240A1C",
+        "offset": 0.2,
+        "opacity": 1
+      },
+      {
+        "color": "#240A1C",
+        "offset": 0.7,
+        "opacity": 1
+      },
+      {
+        "color": "#E665BD",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "orchid/offset-reflection",
+    "family": "Orchid",
+    "name": "09 - Offset Reflection",
+    "stops": [
+      {
+        "color": "#240A1C",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#9A2F7A",
+        "offset": 0.3,
+        "opacity": 1
+      },
+      {
+        "color": "#E665BD",
+        "offset": 0.4,
+        "opacity": 1
+      },
+      {
+        "color": "#9A2F7A",
+        "offset": 0.55,
+        "opacity": 1
+      },
+      {
+        "color": "#240A1C",
+        "offset": 0.85,
+        "opacity": 1
+      },
+      {
+        "color": "#63204B",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "orchid/right-highlight",
+    "family": "Orchid",
+    "name": "10 - Right Highlight",
+    "stops": [
+      {
+        "color": "#63204B",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#9A2F7A",
+        "offset": 0.25,
+        "opacity": 1
+      },
+      {
+        "color": "#9A2F7A",
+        "offset": 0.45,
+        "opacity": 1
+      },
+      {
+        "color": "#EB70C3",
+        "offset": 0.78,
+        "opacity": 1
+      },
+      {
+        "color": "#240A1C",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "orchid/hard-reflection",
+    "family": "Orchid",
+    "name": "11 - Hard Reflection",
+    "stops": [
+      {
+        "color": "#240A1C",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#240A1C",
+        "offset": 0.18,
+        "opacity": 1
+      },
+      {
+        "color": "#63204B",
+        "offset": 0.4,
+        "opacity": 1
+      },
+      {
+        "color": "#E665BD",
+        "offset": 0.49,
+        "opacity": 1
+      },
+      {
+        "color": "#BD4899",
+        "offset": 0.8,
+        "opacity": 1
+      },
+      {
+        "color": "#9A2F7A",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "orchid/edge-reflection",
+    "family": "Orchid",
+    "name": "12 - Edge Reflection",
+    "stops": [
+      {
+        "color": "#63204B",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#240A1C",
+        "offset": 0.35,
+        "opacity": 1
+      },
+      {
+        "color": "#63204B",
+        "offset": 0.6,
+        "opacity": 1
+      },
+      {
+        "color": "#9A2F7A",
+        "offset": 0.8,
+        "opacity": 1
+      },
+      {
+        "color": "#E665BD",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "raspberry/right-reflection",
+    "family": "Raspberry",
+    "name": "01 - Right Reflection",
+    "stops": [
+      {
+        "color": "#910F39",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#3F0315",
+        "offset": 0.2,
+        "opacity": 1
+      },
+      {
+        "color": "#CA134C",
+        "offset": 0.55,
+        "opacity": 1
+      },
+      {
+        "color": "#FD6193",
+        "offset": 0.72,
+        "opacity": 1
+      },
+      {
+        "color": "#910F39",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "raspberry/descending-reflection",
+    "family": "Raspberry",
+    "name": "02 - Descending Reflection",
+    "stops": [
+      {
+        "color": "#FD6193",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#E34073",
+        "offset": 0.25,
+        "opacity": 1
+      },
+      {
+        "color": "#CA134C",
+        "offset": 0.45,
+        "opacity": 1
+      },
+      {
+        "color": "#3F0315",
+        "offset": 0.8,
+        "opacity": 1
+      },
+      {
+        "color": "#910F39",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "raspberry/dual-reflection",
+    "family": "Raspberry",
+    "name": "03 - Dual Reflection",
+    "stops": [
+      {
+        "color": "#E34073",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#FD6193",
+        "offset": 0.25,
+        "opacity": 1
+      },
+      {
+        "color": "#CA134C",
+        "offset": 0.4,
+        "opacity": 1
+      },
+      {
+        "color": "#3F0315",
+        "offset": 0.7,
+        "opacity": 1
+      },
+      {
+        "color": "#CA134C",
+        "offset": 0.94,
+        "opacity": 1
+      },
+      {
+        "color": "#910F39",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "raspberry/double-band",
+    "family": "Raspberry",
+    "name": "04 - Double Band",
+    "stops": [
+      {
+        "color": "#E34073",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#3F0315",
+        "offset": 0.32,
+        "opacity": 1
+      },
+      {
+        "color": "#3F0315",
+        "offset": 0.4,
+        "opacity": 1
+      },
+      {
+        "color": "#FD6193",
+        "offset": 0.7,
+        "opacity": 1
+      },
+      {
+        "color": "#3F0315",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "raspberry/broad-highlight",
+    "family": "Raspberry",
+    "name": "05 - Broad Highlight",
+    "stops": [
+      {
+        "color": "#3F0315",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#910F39",
+        "offset": 0.2,
+        "opacity": 1
+      },
+      {
+        "color": "#FF719E",
+        "offset": 0.5,
+        "opacity": 1
+      },
+      {
+        "color": "#FD6193",
+        "offset": 0.65,
+        "opacity": 1
+      },
+      {
+        "color": "#3F0315",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "raspberry/dark-multi-band",
+    "family": "Raspberry",
+    "name": "06 - Dark Multi-Band",
+    "stops": [
+      {
+        "color": "#3F0315",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#910F39",
+        "offset": 0.3,
+        "opacity": 1
+      },
+      {
+        "color": "#3F0315",
+        "offset": 0.5,
+        "opacity": 1
+      },
+      {
+        "color": "#CA134C",
+        "offset": 0.78,
+        "opacity": 1
+      },
+      {
+        "color": "#3F0315",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "raspberry/centered-reflection",
+    "family": "Raspberry",
+    "name": "07 - Centered Reflection",
+    "stops": [
+      {
+        "color": "#910F39",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#CA134C",
+        "offset": 0.25,
+        "opacity": 1
+      },
+      {
+        "color": "#FF719E",
+        "offset": 0.5,
+        "opacity": 1
+      },
+      {
+        "color": "#FD6193",
+        "offset": 0.6,
+        "opacity": 1
+      },
+      {
+        "color": "#CA134C",
+        "offset": 0.8,
+        "opacity": 1
+      },
+      {
+        "color": "#910F39",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "raspberry/dark-core",
+    "family": "Raspberry",
+    "name": "08 - Dark Core",
+    "stops": [
+      {
+        "color": "#CA134C",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#3F0315",
+        "offset": 0.2,
+        "opacity": 1
+      },
+      {
+        "color": "#3F0315",
+        "offset": 0.7,
+        "opacity": 1
+      },
+      {
+        "color": "#FD6193",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "raspberry/offset-reflection",
+    "family": "Raspberry",
+    "name": "09 - Offset Reflection",
+    "stops": [
+      {
+        "color": "#3F0315",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#CA134C",
+        "offset": 0.3,
+        "opacity": 1
+      },
+      {
+        "color": "#FD6193",
+        "offset": 0.4,
+        "opacity": 1
+      },
+      {
+        "color": "#CA134C",
+        "offset": 0.55,
+        "opacity": 1
+      },
+      {
+        "color": "#3F0315",
+        "offset": 0.85,
+        "opacity": 1
+      },
+      {
+        "color": "#910F39",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "raspberry/right-highlight",
+    "family": "Raspberry",
+    "name": "10 - Right Highlight",
+    "stops": [
+      {
+        "color": "#910F39",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#CA134C",
+        "offset": 0.25,
+        "opacity": 1
+      },
+      {
+        "color": "#CA134C",
+        "offset": 0.45,
+        "opacity": 1
+      },
+      {
+        "color": "#FF719E",
+        "offset": 0.78,
+        "opacity": 1
+      },
+      {
+        "color": "#3F0315",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "raspberry/hard-reflection",
+    "family": "Raspberry",
+    "name": "11 - Hard Reflection",
+    "stops": [
+      {
+        "color": "#3F0315",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#3F0315",
+        "offset": 0.18,
+        "opacity": 1
+      },
+      {
+        "color": "#910F39",
+        "offset": 0.4,
+        "opacity": 1
+      },
+      {
+        "color": "#FD6193",
+        "offset": 0.49,
+        "opacity": 1
+      },
+      {
+        "color": "#E34073",
+        "offset": 0.8,
+        "opacity": 1
+      },
+      {
+        "color": "#CA134C",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "raspberry/edge-reflection",
+    "family": "Raspberry",
+    "name": "12 - Edge Reflection",
+    "stops": [
+      {
+        "color": "#910F39",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#3F0315",
+        "offset": 0.35,
+        "opacity": 1
+      },
+      {
+        "color": "#910F39",
+        "offset": 0.6,
+        "opacity": 1
+      },
+      {
+        "color": "#CA134C",
+        "offset": 0.8,
+        "opacity": 1
+      },
+      {
+        "color": "#FD6193",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "vermilion/right-reflection",
+    "family": "Vermilion",
+    "name": "01 - Right Reflection",
+    "stops": [
+      {
+        "color": "#B13E24",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#621E0F",
+        "offset": 0.2,
+        "opacity": 1
+      },
+      {
+        "color": "#DD512E",
+        "offset": 0.55,
+        "opacity": 1
+      },
+      {
+        "color": "#FEA58F",
+        "offset": 0.72,
+        "opacity": 1
+      },
+      {
+        "color": "#B13E24",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "vermilion/descending-reflection",
+    "family": "Vermilion",
+    "name": "02 - Descending Reflection",
+    "stops": [
+      {
+        "color": "#FEA58F",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#EC7F64",
+        "offset": 0.25,
+        "opacity": 1
+      },
+      {
+        "color": "#DD512E",
+        "offset": 0.45,
+        "opacity": 1
+      },
+      {
+        "color": "#621E0F",
+        "offset": 0.8,
+        "opacity": 1
+      },
+      {
+        "color": "#B13E24",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "vermilion/dual-reflection",
+    "family": "Vermilion",
+    "name": "03 - Dual Reflection",
+    "stops": [
+      {
+        "color": "#EC7F64",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#FEA58F",
+        "offset": 0.25,
+        "opacity": 1
+      },
+      {
+        "color": "#DD512E",
+        "offset": 0.4,
+        "opacity": 1
+      },
+      {
+        "color": "#621E0F",
+        "offset": 0.7,
+        "opacity": 1
+      },
+      {
+        "color": "#DD512E",
+        "offset": 0.94,
+        "opacity": 1
+      },
+      {
+        "color": "#B13E24",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "vermilion/double-band",
+    "family": "Vermilion",
+    "name": "04 - Double Band",
+    "stops": [
+      {
+        "color": "#EC7F64",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#621E0F",
+        "offset": 0.32,
+        "opacity": 1
+      },
+      {
+        "color": "#621E0F",
+        "offset": 0.4,
+        "opacity": 1
+      },
+      {
+        "color": "#FEA58F",
+        "offset": 0.7,
+        "opacity": 1
+      },
+      {
+        "color": "#621E0F",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "vermilion/broad-highlight",
+    "family": "Vermilion",
+    "name": "05 - Broad Highlight",
+    "stops": [
+      {
+        "color": "#621E0F",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#B13E24",
+        "offset": 0.2,
+        "opacity": 1
+      },
+      {
+        "color": "#FFB4A0",
+        "offset": 0.5,
+        "opacity": 1
+      },
+      {
+        "color": "#FEA58F",
+        "offset": 0.65,
+        "opacity": 1
+      },
+      {
+        "color": "#621E0F",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "vermilion/dark-multi-band",
+    "family": "Vermilion",
+    "name": "06 - Dark Multi-Band",
+    "stops": [
+      {
+        "color": "#621E0F",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#B13E24",
+        "offset": 0.3,
+        "opacity": 1
+      },
+      {
+        "color": "#621E0F",
+        "offset": 0.5,
+        "opacity": 1
+      },
+      {
+        "color": "#DD512E",
+        "offset": 0.78,
+        "opacity": 1
+      },
+      {
+        "color": "#621E0F",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "vermilion/centered-reflection",
+    "family": "Vermilion",
+    "name": "07 - Centered Reflection",
+    "stops": [
+      {
+        "color": "#B13E24",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#DD512E",
+        "offset": 0.25,
+        "opacity": 1
+      },
+      {
+        "color": "#FFB4A0",
+        "offset": 0.5,
+        "opacity": 1
+      },
+      {
+        "color": "#FEA58F",
+        "offset": 0.6,
+        "opacity": 1
+      },
+      {
+        "color": "#DD512E",
+        "offset": 0.8,
+        "opacity": 1
+      },
+      {
+        "color": "#B13E24",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "vermilion/dark-core",
+    "family": "Vermilion",
+    "name": "08 - Dark Core",
+    "stops": [
+      {
+        "color": "#DD512E",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#621E0F",
+        "offset": 0.2,
+        "opacity": 1
+      },
+      {
+        "color": "#621E0F",
+        "offset": 0.7,
+        "opacity": 1
+      },
+      {
+        "color": "#FEA58F",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "vermilion/offset-reflection",
+    "family": "Vermilion",
+    "name": "09 - Offset Reflection",
+    "stops": [
+      {
+        "color": "#621E0F",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#DD512E",
+        "offset": 0.3,
+        "opacity": 1
+      },
+      {
+        "color": "#FEA58F",
+        "offset": 0.4,
+        "opacity": 1
+      },
+      {
+        "color": "#DD512E",
+        "offset": 0.55,
+        "opacity": 1
+      },
+      {
+        "color": "#621E0F",
+        "offset": 0.85,
+        "opacity": 1
+      },
+      {
+        "color": "#B13E24",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "vermilion/right-highlight",
+    "family": "Vermilion",
+    "name": "10 - Right Highlight",
+    "stops": [
+      {
+        "color": "#B13E24",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#DD512E",
+        "offset": 0.25,
+        "opacity": 1
+      },
+      {
+        "color": "#DD512E",
+        "offset": 0.45,
+        "opacity": 1
+      },
+      {
+        "color": "#FFB4A0",
+        "offset": 0.78,
+        "opacity": 1
+      },
+      {
+        "color": "#621E0F",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "vermilion/hard-reflection",
+    "family": "Vermilion",
+    "name": "11 - Hard Reflection",
+    "stops": [
+      {
+        "color": "#621E0F",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#621E0F",
+        "offset": 0.18,
+        "opacity": 1
+      },
+      {
+        "color": "#B13E24",
+        "offset": 0.4,
+        "opacity": 1
+      },
+      {
+        "color": "#FEA58F",
+        "offset": 0.49,
+        "opacity": 1
+      },
+      {
+        "color": "#EC7F64",
+        "offset": 0.8,
+        "opacity": 1
+      },
+      {
+        "color": "#DD512E",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "vermilion/edge-reflection",
+    "family": "Vermilion",
+    "name": "12 - Edge Reflection",
+    "stops": [
+      {
+        "color": "#B13E24",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#621E0F",
+        "offset": 0.35,
+        "opacity": 1
+      },
+      {
+        "color": "#B13E24",
+        "offset": 0.6,
+        "opacity": 1
+      },
+      {
+        "color": "#DD512E",
+        "offset": 0.8,
+        "opacity": 1
+      },
+      {
+        "color": "#FEA58F",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "amber/right-reflection",
+    "family": "Amber",
+    "name": "01 - Right Reflection",
+    "stops": [
+      {
+        "color": "#D16F1A",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#803B03",
+        "offset": 0.2,
+        "opacity": 1
+      },
+      {
+        "color": "#F98423",
+        "offset": 0.55,
+        "opacity": 1
+      },
+      {
+        "color": "#FECCA2",
+        "offset": 0.72,
+        "opacity": 1
+      },
+      {
+        "color": "#D16F1A",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "amber/descending-reflection",
+    "family": "Amber",
+    "name": "02 - Descending Reflection",
+    "stops": [
+      {
+        "color": "#FECCA2",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#FBAA6E",
+        "offset": 0.25,
+        "opacity": 1
+      },
+      {
+        "color": "#F98423",
+        "offset": 0.45,
+        "opacity": 1
+      },
+      {
+        "color": "#803B03",
+        "offset": 0.8,
+        "opacity": 1
+      },
+      {
+        "color": "#D16F1A",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "amber/dual-reflection",
+    "family": "Amber",
+    "name": "03 - Dual Reflection",
+    "stops": [
+      {
+        "color": "#FBAA6E",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#FECCA2",
+        "offset": 0.25,
+        "opacity": 1
+      },
+      {
+        "color": "#F98423",
+        "offset": 0.4,
+        "opacity": 1
+      },
+      {
+        "color": "#803B03",
+        "offset": 0.7,
+        "opacity": 1
+      },
+      {
+        "color": "#F98423",
+        "offset": 0.94,
+        "opacity": 1
+      },
+      {
+        "color": "#D16F1A",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "amber/double-band",
+    "family": "Amber",
+    "name": "04 - Double Band",
+    "stops": [
+      {
+        "color": "#FBAA6E",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#803B03",
+        "offset": 0.32,
+        "opacity": 1
+      },
+      {
+        "color": "#803B03",
+        "offset": 0.4,
+        "opacity": 1
+      },
+      {
+        "color": "#FECCA2",
+        "offset": 0.7,
+        "opacity": 1
+      },
+      {
+        "color": "#803B03",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "amber/broad-highlight",
+    "family": "Amber",
+    "name": "05 - Broad Highlight",
+    "stops": [
+      {
+        "color": "#803B03",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#D16F1A",
+        "offset": 0.2,
+        "opacity": 1
+      },
+      {
+        "color": "#FFD3AE",
+        "offset": 0.5,
+        "opacity": 1
+      },
+      {
+        "color": "#FECCA2",
+        "offset": 0.65,
+        "opacity": 1
+      },
+      {
+        "color": "#803B03",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "amber/dark-multi-band",
+    "family": "Amber",
+    "name": "06 - Dark Multi-Band",
+    "stops": [
+      {
+        "color": "#803B03",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#D16F1A",
+        "offset": 0.3,
+        "opacity": 1
+      },
+      {
+        "color": "#803B03",
+        "offset": 0.5,
+        "opacity": 1
+      },
+      {
+        "color": "#F98423",
+        "offset": 0.78,
+        "opacity": 1
+      },
+      {
+        "color": "#803B03",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "amber/centered-reflection",
+    "family": "Amber",
+    "name": "07 - Centered Reflection",
+    "stops": [
+      {
+        "color": "#D16F1A",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#F98423",
+        "offset": 0.25,
+        "opacity": 1
+      },
+      {
+        "color": "#FFD3AE",
+        "offset": 0.5,
+        "opacity": 1
+      },
+      {
+        "color": "#FECCA2",
+        "offset": 0.6,
+        "opacity": 1
+      },
+      {
+        "color": "#F98423",
+        "offset": 0.8,
+        "opacity": 1
+      },
+      {
+        "color": "#D16F1A",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "amber/dark-core",
+    "family": "Amber",
+    "name": "08 - Dark Core",
+    "stops": [
+      {
+        "color": "#F98423",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#803B03",
+        "offset": 0.2,
+        "opacity": 1
+      },
+      {
+        "color": "#803B03",
+        "offset": 0.7,
+        "opacity": 1
+      },
+      {
+        "color": "#FECCA2",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "amber/offset-reflection",
+    "family": "Amber",
+    "name": "09 - Offset Reflection",
+    "stops": [
+      {
+        "color": "#803B03",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#F98423",
+        "offset": 0.3,
+        "opacity": 1
+      },
+      {
+        "color": "#FECCA2",
+        "offset": 0.4,
+        "opacity": 1
+      },
+      {
+        "color": "#F98423",
+        "offset": 0.55,
+        "opacity": 1
+      },
+      {
+        "color": "#803B03",
+        "offset": 0.85,
+        "opacity": 1
+      },
+      {
+        "color": "#D16F1A",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "amber/right-highlight",
+    "family": "Amber",
+    "name": "10 - Right Highlight",
+    "stops": [
+      {
+        "color": "#D16F1A",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#F98423",
+        "offset": 0.25,
+        "opacity": 1
+      },
+      {
+        "color": "#F98423",
+        "offset": 0.45,
+        "opacity": 1
+      },
+      {
+        "color": "#FFD3AE",
+        "offset": 0.78,
+        "opacity": 1
+      },
+      {
+        "color": "#803B03",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "amber/hard-reflection",
+    "family": "Amber",
+    "name": "11 - Hard Reflection",
+    "stops": [
+      {
+        "color": "#803B03",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#803B03",
+        "offset": 0.18,
+        "opacity": 1
+      },
+      {
+        "color": "#D16F1A",
+        "offset": 0.4,
+        "opacity": 1
+      },
+      {
+        "color": "#FECCA2",
+        "offset": 0.49,
+        "opacity": 1
+      },
+      {
+        "color": "#FBAA6E",
+        "offset": 0.8,
+        "opacity": 1
+      },
+      {
+        "color": "#F98423",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "amber/edge-reflection",
+    "family": "Amber",
+    "name": "12 - Edge Reflection",
+    "stops": [
+      {
+        "color": "#D16F1A",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#803B03",
+        "offset": 0.35,
+        "opacity": 1
+      },
+      {
+        "color": "#D16F1A",
+        "offset": 0.6,
+        "opacity": 1
+      },
+      {
+        "color": "#F98423",
+        "offset": 0.8,
+        "opacity": 1
+      },
+      {
+        "color": "#FECCA2",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "combined/warm-spectrum",
+    "family": "Spectrum",
+    "name": "Warm Spectrum",
+    "stops": [
+      {
+        "color": "#9A2F7A",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#CA134C",
+        "offset": 0.3333333333333333,
+        "opacity": 1
+      },
+      {
+        "color": "#DD512E",
+        "offset": 0.6666666666666666,
+        "opacity": 1
+      },
+      {
+        "color": "#F98423",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "combined/metallic-spectrum",
+    "family": "Spectrum",
+    "name": "Metallic Spectrum",
+    "stops": [
+      {
+        "color": "#240A1C",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#E665BD",
+        "offset": 0.14285714285714285,
+        "opacity": 1
+      },
+      {
+        "color": "#3F0315",
+        "offset": 0.2857142857142857,
+        "opacity": 1
+      },
+      {
+        "color": "#FD6193",
+        "offset": 0.42857142857142855,
+        "opacity": 1
+      },
+      {
+        "color": "#621E0F",
+        "offset": 0.5714285714285714,
+        "opacity": 1
+      },
+      {
+        "color": "#FEA58F",
+        "offset": 0.7142857142857143,
+        "opacity": 1
+      },
+      {
+        "color": "#803B03",
+        "offset": 0.8571428571428571,
+        "opacity": 1
+      },
+      {
+        "color": "#FFD3AE",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "combined/dark-spectrum",
+    "family": "Spectrum",
+    "name": "Dark Spectrum",
+    "stops": [
+      {
+        "color": "#240A1C",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#63204B",
+        "offset": 0.25,
+        "opacity": 1
+      },
+      {
+        "color": "#910F39",
+        "offset": 0.5,
+        "opacity": 1
+      },
+      {
+        "color": "#B13E24",
+        "offset": 0.75,
+        "opacity": 1
+      },
+      {
+        "color": "#803B03",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "combined/luminous-spectrum",
+    "family": "Spectrum",
+    "name": "Luminous Spectrum",
+    "stops": [
+      {
+        "color": "#EB70C3",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#FF719E",
+        "offset": 0.3333333333333333,
+        "opacity": 1
+      },
+      {
+        "color": "#FFB4A0",
+        "offset": 0.6666666666666666,
+        "opacity": 1
+      },
+      {
+        "color": "#FFD3AE",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  },
+  {
+    "id": "combined/saturated-spectrum",
+    "family": "Spectrum",
+    "name": "Saturated Spectrum",
+    "stops": [
+      {
+        "color": "#BD4899",
+        "offset": 0.0,
+        "opacity": 1
+      },
+      {
+        "color": "#E34073",
+        "offset": 0.3333333333333333,
+        "opacity": 1
+      },
+      {
+        "color": "#EC7F64",
+        "offset": 0.6666666666666666,
+        "opacity": 1
+      },
+      {
+        "color": "#FBAA6E",
+        "offset": 1.0,
+        "opacity": 1
+      }
+    ]
+  }
+]
