@@ -27,3 +27,6 @@ coverage/
 # Temporary files
 *.tmp
 *.zip
+
+# Local AI agent configuration
+.agents/
