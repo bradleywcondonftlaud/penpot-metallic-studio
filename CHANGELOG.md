@@ -3,7 +3,7 @@
 All notable changes to Metallic Studio will be documented
 in this file.
 
-## [1.0.0] - Unreleased
+## [1.0.0] - 2026-12-05
 
 ### Added
 
