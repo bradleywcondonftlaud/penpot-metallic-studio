@@ -10,6 +10,8 @@ in this file.
 - Extended Color Collection.
 - 15 new metallic color families.
 - 180 additional metallic gradient presets.
+- 30 additional multicolor spectrum gradients.
+- Spectrum collection expanded from 5 to 35 presets.
 - Twelve reflection patterns for each new family.
 
 - Salmon metallic gradients.
@@ -30,7 +32,7 @@ in this file.
 
 ### Changed
 
-- Expanded the catalog from 89 to 269 presets.
+- Expanded the catalog from 89 to 299 presets.
 - Expanded from seven to twenty-two metallic color families.
 - Updated color family filters.
 - Expanded automated test coverage.
