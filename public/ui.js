@@ -1,6 +1,6 @@
 'use strict';
 const $ = id => document.getElementById(id);
-const familyColors = {Orchid:'#9A2F7A',Raspberry:'#CA134C',Vermilion:'#DD512E',Amber:'#F98423',Bronze:'#98653E',Gold:'#D4AF37',Silver:'#B9C0CA',Spectrum:'linear-gradient(90deg,#9A2F7A,#F98423)'};
+const familyColors = {Orchid:'#9A2F7A',Raspberry:'#CA134C',Vermilion:'#DD512E',Amber:'#F98423',Bronze:'#98653E',Gold:'#D4AF37',Silver:'#B9C0CA',"Salmon":"#FA8072","Deep Pink":"#FF1493","Green Yellow":"#ADFF2F","Lime Green":"#32CD32","Dark Green":"#006400","Olive":"#808000","Dark Cyan":"#008B8B","Aqua":"#00FFFF","Steel Blue":"#4682B4","Blue":"#0000FF","Yellow":"#FFFF00","Peach Puff":"#FFDAB9","Khaki":"#F0E68C","Thistle":"#D8BFD8","Dark Violet":"#9400D3",Spectrum:'linear-gradient(90deg,#9A2F7A,#F98423)'};
 let catalog=[], family='Orchid', selected=new Set(), connected=false, pending=null, sequence=0;
 const embedded=window.parent!==window;
 function send(message){window.parent.postMessage(message,'*');}

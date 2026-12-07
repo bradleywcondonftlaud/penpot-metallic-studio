@@ -9,10 +9,10 @@ their Penpot design libraries.
 
 ## Features
 
-- 89 curated gradient presets
-- 84 metallic gradients
+- 269 curated gradient presets
+- 264 metallic gradients
 - Five multicolor spectrum gradients
-- Seven metallic color families
+- Twenty-two metallic color families
 - Twelve metallic reflection patterns
 - Live gradient previews
 - Color family filtering

@@ -3,6 +3,38 @@
 All notable changes to Metallic Studio will be documented
 in this file.
 
+## [1.2.0] - Unreleased
+
+### Added
+
+- Extended Color Collection.
+- 15 new metallic color families.
+- 180 additional metallic gradient presets.
+- Twelve reflection patterns for each new family.
+
+- Salmon metallic gradients.
+- Deep Pink metallic gradients.
+- Green Yellow metallic gradients.
+- Lime Green metallic gradients.
+- Dark Green metallic gradients.
+- Olive metallic gradients.
+- Dark Cyan metallic gradients.
+- Aqua metallic gradients.
+- Steel Blue metallic gradients.
+- Blue metallic gradients.
+- Yellow metallic gradients.
+- Peach Puff metallic gradients.
+- Khaki metallic gradients.
+- Thistle metallic gradients.
+- Dark Violet metallic gradients.
+
+### Changed
+
+- Expanded the catalog from 89 to 269 presets.
+- Expanded from seven to twenty-two metallic color families.
+- Updated color family filters.
+- Expanded automated test coverage.
+
 ## [1.1.0] - Unreleased
 
 ### Added
