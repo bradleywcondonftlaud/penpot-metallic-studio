@@ -1,1 +1,19 @@
-{"name":"metallic-studio","version":"1.0.0","private":true,"scripts":{"start":"node server.cjs","test":"node test.cjs"},"description":"A Penpot plugin for creating reusable metallic gradient assets.","author":"Bradley Condon","license":"MIT","keywords":["penpot","penpot-plugin","gradients","design-system","metallic"]}
+{
+  "name": "metallic-studio",
+  "version": "1.1.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "node test.cjs"
+  },
+  "description": "A Penpot plugin for creating reusable metallic gradient assets.",
+  "author": "Bradley Condon",
+  "license": "MIT",
+  "keywords": [
+    "penpot",
+    "penpot-plugin",
+    "gradients",
+    "design-system",
+    "metallic"
+  ]
+}

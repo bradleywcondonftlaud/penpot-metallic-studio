@@ -3,6 +3,22 @@
 All notable changes to Metallic Studio will be documented
 in this file.
 
+## [1.1.0] - Unreleased
+
+### Added
+
+- Bronze metallic color family.
+- Gold metallic color family.
+- Silver metallic color family.
+- 36 additional metallic gradient presets.
+- Twelve reflection patterns for each new family.
+
+### Changed
+
+- Expanded the gradient catalog from 53 to 89 presets.
+- Expanded the metallic collection from four to seven color families.
+- Updated color family filters and automated tests.
+
 ## [1.0.0] - 2026-12-05
 
 ### Added
